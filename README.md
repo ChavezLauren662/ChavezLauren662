@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi everyone, I'm ChavezLauren662
 
-<!--
-**ChavezLauren662/ChavezLauren662** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer. Minimal code, maximal vibes.
 
-Here are some ideas to get you started:
+> Morning! Working on open source. Mostly Elixir. Enjoys running and yoga. ✌️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Building a static site generator; Around Graz.
+
+**What are you interested in?**
+Mostly developer tooling and distributed systems.
+
+**Which languages do you speak?**
+Speaks Finnish.
+
+**What do you do?**
+I'm a product engineer. Here for the commits. Based in Graz.
